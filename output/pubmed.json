@@ -1,0 +1,63 @@
+[
+  {
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/39763580/",
+    "source_type": "pubmed",
+    "title": "The Impact of Artificial Intelligence on Healthcare: A Comprehensive Review of Advancements in Diagnostics, Treatment, and Operational Efficiency.",
+    "description": "BACKGROUND AND AIMS: Artificial Intelligence (AI) beginning to integrate in healthcare, is ushering in a transformative era, impacting diagnostics, altering personalized treatment, and significantly improving operational efficiency. The study aims to describe AI in healthcare, including important te...",
+    "author": "Md Faiyazuddin, Syed Jalal Q Rahman, Gaurav Anand et al.",
+    "published_date": "2025-01-05",
+    "language": "en",
+    "region": "International",
+    "topic_tags": [
+      "Natural Language Processing Nlp",
+      "Patient Interaction Predictive Analytics",
+      "Medical Professionals Enhancing Diagnosis",
+      "Future Integrating Ai Responsibly",
+      "Budget Constraints Conclusion Healthcare",
+      "Significantly Improving Operational Efficiency",
+      "Synthesizing Recent Literature",
+      "Reducing Related Dangers",
+      "AI ethics",
+      "AI technologies"
+    ],
+    "trust_score": 0.885,
+    "content_chunks": [
+      "BACKGROUND AND AIMS: Artificial Intelligence (AI) beginning to integrate in healthcare, is ushering in a transformative era, impacting diagnostics, altering personalized treatment, and significantly improving operational efficiency. The study aims to describe AI in healthcare, including important technologies like robotics, machine learning (ML), deep learning (DL), and natural language processing (NLP), and to investigate how these technologies are used in patient interaction, predictive analytics, and remote monitoring. The goal of this review is to present a thorough analysis of AI's effects on healthcare while providing stakeholders with a road map for navigating this changing environment.",
+      "METHODS: This review analyzes the impact of AI on healthcare using data from the Web of Science (2014-2024), focusing on keywords like AI, ML, and healthcare applications. It examines the uses and effects of AI on healthcare by synthesizing recent literature and real-world case studies, such as Google Health and IBM Watson Health, highlighting AI technologies, their useful applications, and the difficulties in putting them into practice, including problems with data security and resource limitations. The review also discusses new developments in AI, and how they can affect society.",
+      "RESULTS: The findings demonstrate how AI is enhancing the skills of medical professionals, enhancing diagnosis, and opening the door to more individualized treatment plans, as reflected in the steady rise of AI-related healthcare publications from 158 articles (3.54%) in 2014 to 731 articles (16.33%) by 2024. Core applications like remote monitoring and predictive analytics improve operational effectiveness and patient involvement. However, there are major obstacles to the mainstream implementation of AI in healthcare, including issues with data security and budget constraints.",
+      "CONCLUSION: Healthcare may be transformed by AI, but its successful use requires ethical and responsible use. To meet the changing demands of the healthcare sector and guarantee the responsible application of AI technologies, the evaluation highlights the necessity of ongoing research, instruction, and multidisciplinary cooperation. In the future, integrating AI responsibly will be essential to optimizing its advantages and reducing related dangers."
+    ],
+    "metadata": {
+      "journal": "Health science reports",
+      "all_authors": [
+        "Md Faiyazuddin",
+        "Syed Jalal Q Rahman",
+        "Gaurav Anand",
+        "Reyaz Kausar Siddiqui",
+        "Rachana Mehta",
+        "Mahalaqua Nazli Khatib",
+        "Shilpa Gaidhane",
+        "Quazi Syed Zahiruddin",
+        "Arif Hussain",
+        "Ranjit Sah"
+      ],
+      "mesh_terms": [],
+      "pmid": "39763580"
+    },
+    "score_breakdown": {
+      "author_credibility": 0.85,
+      "citation_score": 0.8,
+      "domain_authority": 1.0,
+      "recency": 0.75,
+      "medical_disclaimer": 1.0,
+      "weights": {
+        "author_credibility": 0.25,
+        "citation_score": 0.2,
+        "domain_authority": 0.25,
+        "recency": 0.15,
+        "medical_disclaimer": 0.15
+      }
+    },
+    "abuse_flags": []
+  }
+]
